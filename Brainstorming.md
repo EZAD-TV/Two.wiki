@@ -23,6 +23,9 @@ Service::set(TwilioHelper::class, 'apop', ['apiKey' => '1234']);
 $ezad = Service::get(TwilioHelper::class);
 $apop = Service::get(TwilioHelper::class, 'apop');
 
+// override param, probably should be used sparingly.
+$apop2 = Service::get(TwilioHelper::class, 'apop', ['apiKey' => 'override']);
+
 // change default
 Service::setDefault(TwilioHelper::class, 'apop');
 $apop = Service::get(TwilioHelper::class);
