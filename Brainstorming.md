@@ -34,6 +34,10 @@ class MassTexter {
 Service::set(TwilioHelper::class, 'ezad', ['apiKey' => 'asdf']);
 Service::set(TwilioHelper::class, 'apop', ['apiKey' => '1234']);
 
+// aliasing, maybe easier in vim. could do argument set stuff for phpstorm autocomplete.
+Service::alias('twilio_apop', TwilioHelper::class, 'apop');
+Service::get('twilio_apop');
+
 $ezad = Service::get(TwilioHelper::class);
 $apop = Service::get(TwilioHelper::class, 'apop');
 
