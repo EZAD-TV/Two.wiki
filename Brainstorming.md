@@ -1,3 +1,17 @@
+# Config
+
+```php
+// load config files from config/path/, using environment from .env
+Two::loadConfig('config/path/', getFromDotEnv());
+
+// use .phpstorm.meta registerArgumentsSet & argumentsSet for auto complete.
+// from config/database.php, ['local' => ['password' => 'pass']]
+// similar to laravel/lumen, and even RPG::config, but with separate files.
+$pass = Two::config('database.local.password');
+```
+
+# Services
+
 ```php
 class TwilioHelper {
   public function __construct($apiKey) {}
